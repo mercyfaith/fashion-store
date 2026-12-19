@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - LUXE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">OttyLuxe.</a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart
+            <span id="cart-count">0</span>
+        </a>
+    </nav>
+</header>
+
+<main class="container details-page">
+
+    <a href="index.html" class="back-link">← Continue Shopping</a>
+
+    <div class="details-layout">
+
+        <!-- PRODUCT IMAGES -->
+        <div class="gallery">
+
+            <div class="main-image">
+                <img id="main-image" src="" alt="Dress">
+            </div>
+
+            <div class="thumbnails" id="thumbnails"></div>
+
+        </div>
+
+        <!-- PRODUCT INFORMATION -->
+        <div class="product-details">
+
+            <p class="category" id="category"></p>
+
+            <h1 id="product-name">Product Name</h1>
+
+            <h2 class="price" id="product-price"></h2>
+
+            <p class="description" id="description"></p>
+
+            <div class="selection">
+                <h4>Select Size</h4>
+                <div class="sizes" id="sizes"></div>
+            </div>
+
+            <div class="selection">
+                <h4>Quantity</h4>
+
+                <div class="quantity">
+                    <button id="decrease">−</button>
+                    <span id="quantity">1</span>
+                    <button id="increase">+</button>
+                </div>
+            </div>
+
+            <h3 class="total">
+                Total: <span id="total-price"></span>
+            </h3>
+
+            <button id="add-cart" class="add-cart">
+                ADD TO CART
+            </button>
+
+            <p class="delivery">
+                ✓ Quality guaranteed
+                <br>
+                ✓ Secure shopping
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- SIMILAR PRODUCTS -->
+    <section class="similar-section">
+
+        <h2>You May Also Like</h2>
+
+        <p class="subtitle">
+            Explore more beautiful styles.
+        </p>
+
+        <div class="carousel-wrapper">
+
+            <button class="carousel-btn prev" id="prev">
+                &#10094;
+            </button>
+
+            <div class="similar-products" id="similar-products"></div>
+
+            <button class="carousel-btn next" id="next">
+                &#10095;
+            </button>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
+
